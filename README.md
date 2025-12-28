@@ -20,8 +20,8 @@ A simple ToDo List app built with React that lets you add, edit, delete, and com
 
 ### 1. Clone the repository
 
-git clone https://github.com/Anu15-git/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/Anu15-git/react-todo-list.git
+cd react-todo-list
 
 ### 2. Install dependencies
 
@@ -43,7 +43,7 @@ App.js // main component with todo logic and layout
 App.css // styles for app, two-column layout, todo boxes
 index.js // React entry point
 
-text
+
 
 ## How It Works
 
